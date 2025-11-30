@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Identity;
-using SanzidSaadi.Entities;
+using SanzidSaadi.Entities.Users;
 
-namespace SanzidSaadi.Pages.Account
+namespace SanzidSaadi.Utils
 {
     internal sealed class IdentityRedirectManager(NavigationManager navigationManager)
     {

@@ -7,10 +7,11 @@ using Microsoft.AspNetCore.Http.Extensions;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Primitives;
-using SanzidSaadi.Entities;
+using SanzidSaadi.Entities.Users;
+using SanzidSaadi.Pages.Account;
 using SanzidSaadi.Pages.Account.Manage;
 
-namespace SanzidSaadi.Pages.Account
+namespace SanzidSaadi.Utils
 {
     internal static class IdentityComponentsEndpointRouteBuilderExtensions
     {

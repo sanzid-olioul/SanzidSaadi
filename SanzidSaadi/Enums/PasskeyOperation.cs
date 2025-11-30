@@ -1,4 +1,4 @@
-namespace SanzidSaadi.Pages.Account
+namespace SanzidSaadi.Enums
 {
     public enum PasskeyOperation
     {

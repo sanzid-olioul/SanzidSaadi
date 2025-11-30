@@ -1,4 +1,4 @@
-namespace SanzidSaadi.Pages.Account
+﻿namespace SanzidSaadi.Models
 {
     public class PasskeyInputModel
     {

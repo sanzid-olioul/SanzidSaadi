@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.UI.Services;
-using SanzidSaadi.Entities;
+using SanzidSaadi.Entities.Users;
 
-namespace SanzidSaadi.Pages.Account
+namespace SanzidSaadi.Utils
 {
     // Remove the "else if (EmailSender is IdentityNoOpEmailSender)" block from RegisterConfirmation.razor after updating with a real implementation.
     internal sealed class IdentityNoOpEmailSender : IEmailSender<AppUser>
